@@ -21,6 +21,11 @@ venv/
 *.swp
 *.swo
 
+# AWS Keys
+*.pem
+*.key
+my-key-pair.pem
+
 # OS
 .DS_Store
 Thumbs.db
